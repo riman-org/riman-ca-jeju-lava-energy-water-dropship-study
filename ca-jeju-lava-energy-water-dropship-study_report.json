@@ -870,5 +870,9 @@
       ],
       "conclusion": "L'évaluation empirique de l'Eau d'Énergie de Lave de Jeju de RIMAN Skincare au Canada démontre une forte adéquation produit-marché en termes de performance sensorielle et d'adaptation au microclimat, comme en témoignent les scores élevés Top-2-Box pour la texture et l'hydratation. Cependant, le modèle actuel de drop-shipping sans stock fait face à des vents contraires substantiels en raison de la faible confiance dans les revendications brevetées liées à la mélanine et de l'opacité réglementaire perçue. Le NPS profondément négatif (-73.0) reflète des barrières structurelles telles que les lacunes en matière de reconnaissance de marque et l'incertitude des marges parmi les planificateurs indépendants. La remédiation stratégique nécessite de déplacer le focus des affirmations biochimiques abstraites vers des avantages tangibles et vérifiables tels que la transparence INCI propre et la nutrition minérale. En déployant des actifs visuels robustes et en clarifiant les voies de conformité de Santé Canada, RIMAN peut transformer les partenaires B2B sceptiques en défenseurs, stabilisant ainsi la phase de démarrage à froid du modèle commercial sans abonnement automatique."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
